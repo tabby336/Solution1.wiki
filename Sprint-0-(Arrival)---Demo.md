@@ -1,4 +1,4 @@
 # Retrospective
 
 
-# Planning - Sprint 1 (Dark Solution Rises)
+# Planning - Sprint 1 (Solution1 Begins)
