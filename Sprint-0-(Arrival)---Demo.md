@@ -7,6 +7,7 @@
 ### Tasks from Multiple Sprints Stories
 - Created [platform skeleton](https://github.com/tabby336/Solution1/issues/19).
 - Created [migrations](https://github.com/tabby336/Solution1/issues/26).
+- Implemented [Repository Pattern](https://github.com/tabby336/Solution1/issues/29).
 - [DTO and Repository](https://github.com/tabby336/Solution1/issues/22) for Modules.
 - Marks [model](https://github.com/tabby336/Solution1/issues/28) and [repository](https://github.com/tabby336/Solution1/issues/27).
 
@@ -14,6 +15,6 @@
 - [Login](https://github.com/tabby336/Solution1/issues/10) functionality.
 - Added [Donate button](https://github.com/tabby336/Solution1/issues/4).
 
-**Delivered points: 9**
+**Delivered points: 10**
 
 # Planning - Sprint 1 (Solution1 Begins)
